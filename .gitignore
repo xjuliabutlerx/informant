@@ -1,0 +1,13 @@
+# Environment variables and secrets
+.env
+
+# Personal configuration (use config-example.json as a template)
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS
+.DS_Store

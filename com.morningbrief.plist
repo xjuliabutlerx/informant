@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.morningbrief</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <!-- Replace with the output of: which python3 -->
+        <string>/usr/local/bin/python3</string>
+        <!-- Replace with the absolute path to your main.py -->
+        <string>/Users/YOUR_USERNAME/Documents/Coding/informant/main.py</string>
+        <string>--group</string>
+        <string>morning</string>
+    </array>
+
+    <!-- Run every day at 07:00 local time -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>7</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <!-- Inherit your shell environment so .env and PATH resolve correctly -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <!-- Working directory is set below; dotenv will load .env from there -->
+    </dict>
+
+    <key>WorkingDirectory</key>
+    <!-- Replace with the absolute path to your informant project folder -->
+    <string>/Users/YOUR_USERNAME/Documents/Coding/informant</string>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/morningbrief.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/morningbrief.error.log</string>
+
+    <!-- Restart on failure (optional) -->
+    <key>KeepAlive</key>
+    <false/>
+</dict>
+</plist>

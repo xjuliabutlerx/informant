@@ -1,0 +1,28 @@
+{
+  "recipient_email": "you@example.com",
+  "sender_name": "Informant",
+  "articles_per_topic": 5,
+  "preferred_sources": ["bbc-news", "the-wall-street-journal", "the-new-york-times", "cnbc", "nbc-news"],
+  "groups": {
+    "morning": {
+      "topics": [
+        "Topic One",
+        "Topic Two",
+        "Topic Three"
+      ],
+      "email_subject": "Your Morning Brief",
+      "send_time": "07:00",
+      "weekdays_only": false
+    },
+    "afternoon": {
+      "topics": [
+        "Stocks and Markets"
+      ],
+      "tickers": ["TICK1", "TICK2", "TICK3"],
+      "articles_per_ticker": 2,
+      "email_subject": "Market Close Brief",
+      "send_time": "18:00",
+      "weekdays_only": true
+    }
+  }
+}
