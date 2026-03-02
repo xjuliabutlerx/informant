@@ -1,5 +1,9 @@
 # Informant — AI-Powered Morning News Brief
 
+[![GitHub](https://img.shields.io/badge/GitHub-informant-181717?logo=github)](https://github.com/xjuliabutlerx/informant)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Claude](https://img.shields.io/badge/Powered_by-Claude-CC785C?logo=anthropic&logoColor=white)](https://www.anthropic.com/)
+
 Informant fetches the latest news for topics you care about, summarises them with Claude, and delivers a clean HTML email to your inbox every morning.
 
 ---
