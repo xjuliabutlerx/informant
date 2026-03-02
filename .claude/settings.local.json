@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Skill(claude-developer-platform)",
-      "Bash(pip install:*)",
-      "Bash(python:*)"
-    ]
-  }
-}
