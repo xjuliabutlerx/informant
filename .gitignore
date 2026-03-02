@@ -9,5 +9,8 @@ __pycache__/
 *.py[cod]
 *.pyo
 
+# Claude Code local settings
+.claude/
+
 # macOS
 .DS_Store
